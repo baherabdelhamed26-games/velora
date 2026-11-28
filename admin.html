@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELORA admin</title>
+<meta name="description" content="VELORA store dashboard.">
+<link rel="canonical" href="https://baherabdelhamed26-games.github.io/velora/admin.html">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VELORA">
+<meta property="og:title" content="VELORA admin">
+<meta property="og:description" content="VELORA store dashboard.">
+<meta property="og:image" content="https://baherabdelhamed26-games.github.io/velora/assets/shoes/hero.jpg">
+<meta property="og:url" content="https://baherabdelhamed26-games.github.io/velora/admin.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="admin">
+<div class="announce"><div class="announce__track"><span>Cash on delivery across Egypt · Free delivery over 3,000 EGP · 14-day exchanges · Collection 01 is live</span><span aria-hidden="true">Cash on delivery across Egypt · Free delivery over 3,000 EGP · 14-day exchanges · Collection 01 is live</span></div></div>
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <a class="logo" href="index.html" aria-label="VELORA home"><span>VELORA</span></a>
+    <nav class="nav" aria-label="Main"><a href="shop.html">Shop</a><a href="shop.html?gender=men">Men</a><a href="shop.html?gender=women">Women</a><a href="shop.html?gender=limited">Limited</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="head-tools">
+      <a class="cart-link" href="cart.html">Bag <span class="cart-count" data-cart-count>0</span></a>
+      <button class="burger" type="button" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav"><div class="wrap"><a href="shop.html">Shop</a><a href="shop.html?gender=men">Men</a><a href="shop.html?gender=women">Women</a><a href="shop.html?gender=limited">Limited</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="cart.html">Bag</a></div></div>
+</header>
+<main><div class="wrap admin">
+  <div data-admin-gate>
+    <form class="login" data-login-form>
+      <h1>VELORA admin</h1>
+      <p>Enter the store passcode to manage orders and stock.</p>
+      <div class="field"><label for="pin">Passcode</label><input id="pin" name="pin" type="password" autocomplete="current-password" placeholder="••••••••" required>
+      <span class="err" data-login-err>Wrong passcode. Try again.</span></div>
+      <button class="btn btn--solid btn--block" type="submit">Unlock</button>
+    </form>
+  </div>
+
+  <div data-admin-app style="display:none">
+    <div class="admin__bar">
+      <div><p class="eyebrow">VELORA</p><h1 style="font-size:clamp(1.6rem,3vw,2.2rem);text-transform:uppercase;margin-top:8px">Store dashboard</h1></div>
+      <div style="display:flex;gap:10px"><button class="btn btn--sm" data-export>Export orders</button><button class="btn btn--sm" data-logout>Lock</button></div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><span>Orders</span><strong data-stat-orders>0</strong></div>
+      <div class="stat"><span>Revenue</span><strong data-stat-revenue>0 EGP</strong></div>
+      <div class="stat"><span>New / unhandled</span><strong data-stat-new>0</strong></div>
+      <div class="stat"><span>Average order</span><strong data-stat-aov>0 EGP</strong></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab is-on" data-tab="orders">Orders</button>
+      <button class="tab" data-tab="products">Products &amp; stock</button>
+      <button class="tab" data-tab="help">How it works</button>
+    </div>
+
+    <div data-pane="orders">
+      <table class="table">
+        <thead><tr><th>Order</th><th>Customer</th><th>Address</th><th>Items</th><th>Total</th><th>Status</th><th></th></tr></thead>
+        <tbody data-orders-body></tbody>
+      </table>
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn--sm" data-seed-demo>Add sample order</button>
+      </div>
+    </div>
+
+    <div data-pane="products" style="display:none">
+      <table class="table">
+        <thead><tr><th>Image</th><th>Product</th><th>Price (EGP)</th><th>Stock</th><th>Live</th><th></th></tr></thead>
+        <tbody data-products-body></tbody>
+      </table>
+      <p class="muted" style="font-size:.8rem;margin-top:14px">Price and stock changes apply to the storefront on this device immediately.</p>
+    </div>
+
+    <div data-pane="help" style="display:none">
+      <div class="panel" style="max-width:760px">
+        <h2>How this dashboard works</h2>
+        <p style="font-size:.9rem;color:#3a3a37">Orders placed on the storefront are saved in this browser and listed here. Change a status, export them as a file, or delete a test order.</p>
+        <p style="font-size:.9rem;color:#3a3a37;margin-top:12px">Because the store runs without a server, orders and stock live on the device that placed them. For orders from customers on other phones, the WhatsApp confirmation message is the record — the customer sends it to you with one tap at checkout.</p>
+        <p style="font-size:.9rem;color:#3a3a37;margin-top:12px">To move to a real database with orders from every visitor in one place, the store needs a hosted backend. Ask us and we will set it up.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><span>VELORA</span></a>
+        <p class="blurb">Original footwear from Cairo. Designed in-house, made in small runs, sold direct.</p>
+        <a class="btn btn--light btn--sm" href="https://wa.me/201030823989?text=Hello%20VELORA" target="_blank" rel="noopener" style="margin-top:20px">WhatsApp us</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <div class="foot-links">
+          <a href="shop.html">All sneakers</a>
+          <a href="shop.html?gender=men">Men</a>
+          <a href="shop.html?gender=women">Women</a>
+          <a href="shop.html?gender=limited">Limited edition</a>
+        </div>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <div class="foot-links">
+          <a href="about.html">About VELORA</a>
+          <a href="about.html#sizing">Size guide</a>
+          <a href="about.html">Delivery &amp; returns</a>
+          <a href="contact.html">Contact</a>
+          <a href="admin.html">Store admin</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="foot-links">
+          <a href="https://wa.me/201030823989" target="_blank" rel="noopener">+20 103 082 3989</a>
+          <span>Cairo, Egypt</span>
+          <span>Sun–Thu, 10:00–18:00</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> VELORA. All rights reserved.</span>
+      <span class="pay">Cash on delivery · Nationwide delivery · 14-day exchanges</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

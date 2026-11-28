@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — VELORA</title>
+<meta name="description" content="Complete your VELORA order. Cash on delivery, nationwide delivery in Egypt.">
+<link rel="canonical" href="https://baherabdelhamed26-games.github.io/velora/checkout.html">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VELORA">
+<meta property="og:title" content="Checkout — VELORA">
+<meta property="og:description" content="Complete your VELORA order. Cash on delivery, nationwide delivery in Egypt.">
+<meta property="og:image" content="https://baherabdelhamed26-games.github.io/velora/assets/shoes/hero.jpg">
+<meta property="og:url" content="https://baherabdelhamed26-games.github.io/velora/checkout.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="checkout">
+<div class="announce"><div class="announce__track"><span>Cash on delivery across Egypt · Free delivery over 3,000 EGP · 14-day exchanges · Collection 01 is live</span><span aria-hidden="true">Cash on delivery across Egypt · Free delivery over 3,000 EGP · 14-day exchanges · Collection 01 is live</span></div></div>
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <a class="logo" href="index.html" aria-label="VELORA home"><span>VELORA</span></a>
+    <nav class="nav" aria-label="Main"><a href="shop.html">Shop</a><a href="shop.html?gender=men">Men</a><a href="shop.html?gender=women">Women</a><a href="shop.html?gender=limited">Limited</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="head-tools">
+      <a class="cart-link" href="cart.html">Bag <span class="cart-count" data-cart-count>0</span></a>
+      <button class="burger" type="button" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav"><div class="wrap"><a href="shop.html">Shop</a><a href="shop.html?gender=men">Men</a><a href="shop.html?gender=women">Women</a><a href="shop.html?gender=limited">Limited</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="cart.html">Bag</a></div></div>
+</header>
+<main><section class="page-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="cart.html">Bag</a><span>/</span><span>Checkout</span></div>
+    <h1>Checkout</h1>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="checkout">
+    <div>
+      <form class="panel" data-co-form novalidate>
+        <h2>Delivery details</h2>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Full name" required>
+          <span class="err">Enter your full name.</span>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+          <span class="err">Enter a valid Egyptian mobile number.</span>
+        </div>
+        <div class="field--row">
+          <div class="field">
+            <label for="gov">Governorate</label>
+            <select id="gov" name="gov" data-gov required></select>
+            <span class="err">Choose your governorate.</span>
+          </div>
+          <div class="field">
+            <label for="city">City / area</label>
+            <input id="city" name="city" type="text" placeholder="New Cairo" required>
+            <span class="err">Enter your city or area.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="address">Full address</label>
+          <input id="address" name="address" type="text" placeholder="Street, building, floor, apartment" required>
+          <span class="err">Enter your full address so the courier can find you.</span>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="notes">Order notes (optional)</label>
+          <textarea id="notes" name="notes" placeholder="Landmark, preferred delivery time, gift note…"></textarea>
+        </div>
+      </form>
+
+      <div class="panel">
+        <h2>Payment</h2>
+        <div class="pay-opt">
+          <span class="dot"></span>
+          <div><strong>Cash on delivery</strong><span>Pay the courier when your order arrives. Available everywhere in Egypt.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="summary">
+      <h3>Your order</h3>
+      <div class="mini" data-mini></div>
+      <div class="summary__row" style="margin-top:14px"><span>Subtotal</span><span data-co-sub>0 EGP</span></div>
+      <div class="summary__row"><span>Delivery</span><span data-co-ship>—</span></div>
+      <div class="summary__row total"><span>Total</span><span data-co-total>0 EGP</span></div>
+      <button class="btn btn--solid btn--block" type="button" data-place-order style="margin-top:18px">Place order</button>
+      <p class="note">You will get an order number to confirm on WhatsApp.</p>
+    </aside>
+  </div>
+  <div data-confirm style="display:none"></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><span>VELORA</span></a>
+        <p class="blurb">Original footwear from Cairo. Designed in-house, made in small runs, sold direct.</p>
+        <a class="btn btn--light btn--sm" href="https://wa.me/201030823989?text=Hello%20VELORA" target="_blank" rel="noopener" style="margin-top:20px">WhatsApp us</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <div class="foot-links">
+          <a href="shop.html">All sneakers</a>
+          <a href="shop.html?gender=men">Men</a>
+          <a href="shop.html?gender=women">Women</a>
+          <a href="shop.html?gender=limited">Limited edition</a>
+        </div>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <div class="foot-links">
+          <a href="about.html">About VELORA</a>
+          <a href="about.html#sizing">Size guide</a>
+          <a href="about.html">Delivery &amp; returns</a>
+          <a href="contact.html">Contact</a>
+          <a href="admin.html">Store admin</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="foot-links">
+          <a href="https://wa.me/201030823989" target="_blank" rel="noopener">+20 103 082 3989</a>
+          <span>Cairo, Egypt</span>
+          <span>Sun–Thu, 10:00–18:00</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> VELORA. All rights reserved.</span>
+      <span class="pay">Cash on delivery · Nationwide delivery · 14-day exchanges</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
