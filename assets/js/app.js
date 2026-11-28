@@ -1,4 +1,4 @@
-/* VELORA storefront engine — catalogue, cart, checkout, admin.
+/* BEBO SHOES storefront engine — catalogue, cart, checkout, admin.
    Runs against Supabase when window.VELORA_CONFIG is filled in, otherwise
    falls back to the bundled catalogue + this device's storage. */
 (function () {
@@ -198,7 +198,7 @@
     return '<article class="card reveal">' +
       '<div class="card__media">' + badge +
         '<a href="product.html?id=' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' +
-          '<img src="' + p.images[0] + '" alt="' + esc(p.name) + ' — VELORA" loading="lazy" width="700" height="700">' +
+          '<img src="' + p.images[0] + '" alt="' + esc(p.name) + ' — BEBO SHOES" loading="lazy" width="700" height="700">' +
           '<img src="' + (p.images[1] || p.images[0]) + '" alt="" aria-hidden="true" loading="lazy" width="700" height="700">' +
         '</a>' +
         '<div class="card__quick"><button type="button" data-quick-add="' + p.id + '">Quick add — ' + esc(p.sizes[0]) + '</button></div>' +
@@ -330,7 +330,7 @@
     var p = product(q.get('id')) || liveProducts()[0];
     var root = $('[data-pdp]');
     if (!p || !root) return;
-    document.title = p.name + ' — VELORA';
+    document.title = p.name + ' — BEBO SHOES';
     var state = { size: null, color: p.colors[0].name, qty: 1, img: 0 };
 
     $('[data-pdp-crumbs]').innerHTML = '<a href="index.html">Home</a><span>/</span><a href="shop.html">Shop</a><span>/</span><span>' + esc(p.name) + '</span>';
@@ -511,11 +511,11 @@
     view.style.display = 'block';
     var order = findOrder(id);
     if (!order) {
-      view.innerHTML = '<div class="confirm"><h1>Order not found</h1><p class="muted" style="margin-top:14px">We could not find that order in this browser. Message us on WhatsApp with your order number and we will find it.</p><a class="btn" href="https://wa.me/' + WHATSAPP + '?text=Hello%20VELORA%2C%20my%20order%20number%20is%20' + encodeURIComponent(id) + '" target="_blank" rel="noopener" style="margin-top:24px">Message us</a><a class="link-arrow" href="shop.html" style="display:block;margin-top:18px">Continue shopping</a></div>';
+      view.innerHTML = '<div class="confirm"><h1>Order not found</h1><p class="muted" style="margin-top:14px">We could not find that order in this browser. Message us on WhatsApp with your order number and we will find it.</p><a class="btn" href="https://wa.me/' + WHATSAPP + '?text=Hello%20BEBO SHOES%2C%20my%20order%20number%20is%20' + encodeURIComponent(id) + '" target="_blank" rel="noopener" style="margin-top:24px">Message us</a><a class="link-arrow" href="shop.html" style="display:block;margin-top:18px">Continue shopping</a></div>';
       return;
     }
     var waLines = order.items.map(function (i) { return '• ' + i.name + ' — ' + i.color + ' / EU ' + i.size + ' ×' + i.qty; }).join('\n');
-    var msg = 'Hello VELORA, I just placed order ' + order.id + '.\n\n' + waLines + '\n\nTotal: ' + egp(order.total) + ' (Cash on Delivery)\nName: ' + order.customer.name + '\nAddress: ' + order.customer.address + ', ' + order.customer.city + ', ' + order.customer.gov + '\nPhone: ' + order.customer.phone;
+    var msg = 'Hello BEBO SHOES, I just placed order ' + order.id + '.\n\n' + waLines + '\n\nTotal: ' + egp(order.total) + ' (Cash on Delivery)\nName: ' + order.customer.name + '\nAddress: ' + order.customer.address + ', ' + order.customer.city + ', ' + order.customer.gov + '\nPhone: ' + order.customer.phone;
     var wa = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
     view.innerHTML = '<div class="confirm">' +
       '<div class="confirm__tick">✓</div><h1>Order confirmed</h1>' +
@@ -543,7 +543,7 @@
       ev.preventDefault();
       var name = (f.name.value || '').trim(), msg = (f.message.value || '').trim();
       if (!name || !msg) return;
-      window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hello VELORA, I am ' + name + '.\n\n' + msg), '_blank', 'noopener');
+      window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hello BEBO SHOES, I am ' + name + '.\n\n' + msg), '_blank', 'noopener');
     });
   }
 
@@ -621,7 +621,7 @@
       if (ev.target.closest('[data-export]')) {
         fetchAdminOrders().then(function (list) {
           var blob = new Blob([JSON.stringify(list, null, 2)], { type: 'application/json' });
-          var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'velora-orders.json'; a.click();
+          var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'bebo-shoes-orders.json'; a.click();
           URL.revokeObjectURL(a.href);
         });
         return;
